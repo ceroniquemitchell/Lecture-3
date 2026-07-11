@@ -1,0 +1,23 @@
+
+body {
+background-color: rgb(253, 176, 215);
+}
+
+h1 {
+color: rgb(212, 0, 99);
+text-align: center;
+font-family: cursive;
+}
+
+h2 {
+
+color: rgb(134, 4, 84);
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+
+}
+
+p {
+    color: rgb(60, 0, 25);
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 15px;
+}
